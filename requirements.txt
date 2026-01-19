@@ -1,0 +1,14 @@
+psycopg2
+boto3
+python-dotenv
+tabulate
+fastapi
+uvicorn
+streamlit
+pandas
+requests
+
+# Development and Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-mock>=3.10.0
